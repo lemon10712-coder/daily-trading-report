@@ -2599,31 +2599,62 @@
           "affected_symbols": 5
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "recorded_at": "2026-12-01T06:20:36.508Z",
+      "reviewed_symbols": 15,
+      "average_score": 68.7,
+      "verdict": "部分正確，需調整",
+      "direction_correct": 10,
+      "direction_wrong": 4,
+      "main_pick_count": 3,
+      "main_pick_triggered": 3,
+      "main_pick_wins": 2,
+      "main_pick_losses": 1,
+      "lessons": [
+        {
+          "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
+          "affected_symbols": 15
+        },
+        {
+          "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "affected_symbols": 4
+        },
+        {
+          "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
+          "affected_symbols": 4
+        },
+        {
+          "rule": "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位",
+          "affected_symbols": 4
+        }
+      ]
     }
   ],
   "recurring_lessons": [
     {
       "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
-      "occurrence_days": 77,
-      "affected_symbols_total": 1106,
+      "occurrence_days": 78,
+      "affected_symbols_total": 1121,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "eligible_for_review"
     },
     {
       "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-      "occurrence_days": 77,
-      "affected_symbols_total": 549,
+      "occurrence_days": 78,
+      "affected_symbols_total": 553,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "eligible_for_review"
     },
     {
       "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-      "occurrence_days": 74,
-      "affected_symbols_total": 404,
+      "occurrence_days": 75,
+      "affected_symbols_total": 408,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "status": "eligible_for_review"
     },
     {
@@ -2636,10 +2667,10 @@
     },
     {
       "rule": "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位",
-      "occurrence_days": 36,
-      "affected_symbols_total": 264,
+      "occurrence_days": 37,
+      "affected_symbols_total": 268,
       "first_seen": "2026-07-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "eligible_for_review"
     },
     {
@@ -2660,15 +2691,15 @@
     }
   ],
   "summary": {
-    "trading_days": 82,
-    "average_strategy_score": 44.2,
-    "total_reviewed_symbols": 1128,
-    "main_pick_count": 171,
-    "main_pick_triggered": 84,
-    "main_pick_wins": 31,
-    "main_pick_losses": 53,
-    "direction_correct": 447,
-    "direction_wrong": 549
+    "trading_days": 83,
+    "average_strategy_score": 44.5,
+    "total_reviewed_symbols": 1143,
+    "main_pick_count": 174,
+    "main_pick_triggered": 87,
+    "main_pick_wins": 33,
+    "main_pick_losses": 54,
+    "direction_correct": 457,
+    "direction_wrong": 553
   },
-  "updated_at": "2026-11-30T06:20:39.571Z"
+  "updated_at": "2026-12-01T06:20:36.508Z"
 }
