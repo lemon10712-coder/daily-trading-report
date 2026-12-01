@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/1 下午12:20:55",
-  "updated_at_iso": "2026-12-01T04:20:55.736Z",
+  "updated_at": "2026/12/1 下午12:26:01",
+  "updated_at_iso": "2026-12-01T04:26:01.502Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -10,14 +10,14 @@
   },
   "prices": {
     "1303": {
-      "price": 269.5,
-      "change_pct": 4.05,
-      "source": "twse_mis",
+      "price": 272,
+      "change_pct": 5.02,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "2308": {
-      "price": 1175,
-      "change_pct": 0.86,
+      "price": 1180,
+      "change_pct": 1.29,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -28,8 +28,8 @@
       "stale": false
     },
     "2327": {
-      "price": 392,
-      "change_pct": 5.09,
+      "price": 391,
+      "change_pct": 4.83,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -40,8 +40,8 @@
       "stale": false
     },
     "2383": {
-      "price": 4210,
-      "change_pct": 6.18,
+      "price": 4195,
+      "change_pct": 5.8,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -52,9 +52,9 @@
       "stale": false
     },
     "3017": {
-      "price": 2975,
-      "change_pct": -1.49,
-      "source": "yahoo_finance_tw",
+      "price": 2940,
+      "change_pct": -2.65,
+      "source": "twse_mis",
       "stale": false
     },
     "3037": {
@@ -64,20 +64,20 @@
       "stale": false
     },
     "3189": {
-      "price": 619,
-      "change_pct": 6.91,
+      "price": 618,
+      "change_pct": 6.74,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "3711": {
-      "price": 580,
-      "change_pct": 3.02,
+      "price": 578,
+      "change_pct": 2.66,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "5871": {
-      "price": 96.8,
-      "change_pct": -1.73,
+      "price": 96.7,
+      "change_pct": -1.83,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -88,15 +88,15 @@
       "stale": false
     },
     "0050": {
-      "price": 98.55,
-      "change_pct": 1.7,
+      "price": 98.45,
+      "change_pct": 1.6,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "00631L": {
-      "price": 28.3,
-      "change_pct": 2.06,
-      "source": "twse_mis",
+      "price": 28.57,
+      "change_pct": 3.03,
+      "source": "yahoo_finance_tw",
       "stale": false
     }
   }
