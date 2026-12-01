@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/1 上午9:11:00",
-  "updated_at_iso": "2026-12-01T01:11:00.978Z",
+  "updated_at": "2026/12/1 上午9:15:59",
+  "updated_at_iso": "2026-12-01T01:15:59.971Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -10,9 +10,9 @@
   },
   "prices": {
     "1303": {
-      "price": 259,
-      "change_pct": 7.47,
-      "source": "yahoo_finance_tw",
+      "price": 264,
+      "change_pct": 1.93,
+      "source": "twse_mis",
       "stale": false
     },
     "2308": {
@@ -70,9 +70,9 @@
       "stale": false
     },
     "3711": {
-      "price": 566,
-      "change_pct": 0.53,
-      "source": "twse_mis",
+      "price": 563,
+      "change_pct": 9.53,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "5871": {
@@ -94,9 +94,9 @@
       "stale": false
     },
     "00631L": {
-      "price": 28.06,
-      "change_pct": 1.19,
-      "source": "twse_mis",
+      "price": 27.73,
+      "change_pct": 9.17,
+      "source": "yahoo_finance_tw",
       "stale": false
     }
   }
