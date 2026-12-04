@@ -1,279 +1,279 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-03T00:15:38.686Z",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-04T00:15:35.051Z",
   "source": "twse_open_api_stock_day_all",
   "note": "這是 TWSE 現股成交量/漲跌幅排行（非 TAIFEX 個股期貨原始排行），daily-report-prompt.md 第 1 步用這份當候選池基礎，仍需 WebSearch 確認每檔是否有對應期貨合約掛牌",
-  "total_stocks": 1380,
+  "total_stocks": 1382,
   "candidates": [
     {
       "symbol": "2330",
       "name": "台積電",
-      "close": 2310,
-      "change": 30,
-      "change_pct": 1.32,
-      "volume": 30189343,
-      "turnover": 69851855069
+      "close": 2315,
+      "change": 5,
+      "change_pct": 0.22,
+      "volume": 25137280,
+      "turnover": 58085426165
     },
     {
       "symbol": "2454",
       "name": "聯發科",
-      "close": 3925,
-      "change": -235,
-      "change_pct": -5.65,
-      "volume": 13351946,
-      "turnover": 54428479465
+      "close": 3995,
+      "change": 70,
+      "change_pct": 1.78,
+      "volume": 8919674,
+      "turnover": 35456847525
     },
     {
       "symbol": "3037",
       "name": "欣興",
-      "close": 759,
-      "change": -22,
-      "change_pct": -2.82,
-      "volume": 55678123,
-      "turnover": 44026934089
-    },
-    {
-      "symbol": "3443",
-      "name": "創意",
-      "close": 6380,
-      "change": 230,
-      "change_pct": 3.74,
-      "volume": 4816599,
-      "turnover": 31292806755
+      "close": 826,
+      "change": 67,
+      "change_pct": 8.83,
+      "volume": 40099521,
+      "turnover": 32784636550
     },
     {
       "symbol": "2383",
       "name": "台光電",
-      "close": 4180,
-      "change": 30,
-      "change_pct": 0.72,
-      "volume": 6971129,
-      "turnover": 30141530735
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "close": 516,
-      "change": 37,
-      "change_pct": 7.72,
-      "volume": 52741586,
-      "turnover": 27222157242
-    },
-    {
-      "symbol": "2313",
-      "name": "華通",
-      "close": 226,
-      "change": 3.5,
-      "change_pct": 1.57,
-      "volume": 112637430,
-      "turnover": 26209002380
-    },
-    {
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "close": 3930,
-      "change": -300,
-      "change_pct": -7.09,
-      "volume": 5381818,
-      "turnover": 22336701400
-    },
-    {
-      "symbol": "1303",
-      "name": "南亞",
-      "close": 254,
-      "change": -13,
-      "change_pct": -4.87,
-      "volume": 83907530,
-      "turnover": 22155583594
-    },
-    {
-      "symbol": "3189",
-      "name": "景碩",
-      "close": 580,
-      "change": -27,
-      "change_pct": -4.45,
-      "volume": 33627603,
-      "turnover": 20139877148
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "close": 357.5,
-      "change": -11.5,
-      "change_pct": -3.12,
-      "volume": 53428053,
-      "turnover": 19958887659
-    },
-    {
-      "symbol": "8046",
-      "name": "南電",
-      "close": 733,
-      "change": -59,
-      "change_pct": -7.45,
-      "volume": 25613493,
-      "turnover": 19657278642
+      "close": 4595,
+      "change": 415,
+      "change_pct": 9.93,
+      "volume": 5812933,
+      "turnover": 26212080750
     },
     {
       "symbol": "2308",
       "name": "台達電",
-      "close": 1125,
-      "change": -40,
-      "change_pct": -3.43,
-      "volume": 16479093,
-      "turnover": 18956774210
+      "close": 1235,
+      "change": 110,
+      "change_pct": 9.78,
+      "volume": 21169781,
+      "turnover": 25682741460
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "close": 274.5,
+      "change": 20.5,
+      "change_pct": 8.07,
+      "volume": 91686786,
+      "turnover": 24379975964
+    },
+    {
+      "symbol": "3189",
+      "name": "景碩",
+      "close": 620,
+      "change": 40,
+      "change_pct": 6.9,
+      "volume": 32056229,
+      "turnover": 19681490118
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "close": 235.5,
+      "change": 9.5,
+      "change_pct": 4.2,
+      "volume": 84403066,
+      "turnover": 19554375642
+    },
+    {
+      "symbol": "3443",
+      "name": "創意",
+      "close": 6620,
+      "change": 240,
+      "change_pct": 3.76,
+      "volume": 2697559,
+      "turnover": 17365155185
     },
     {
       "symbol": "1802",
       "name": "台玻",
-      "close": 66.1,
-      "change": -2.1,
-      "change_pct": -3.08,
-      "volume": 267227391,
-      "turnover": 18274577429
+      "close": 68.7,
+      "change": 2.6,
+      "change_pct": 3.93,
+      "volume": 249170116,
+      "turnover": 17129428844
     },
     {
       "symbol": "2327",
       "name": "國巨*",
-      "close": 374,
-      "change": -13,
-      "change_pct": -3.36,
-      "volume": 44330680,
-      "turnover": 17168558345
+      "close": 399.5,
+      "change": 25.5,
+      "change_pct": 6.82,
+      "volume": 41663485,
+      "turnover": 16409954026
     },
     {
-      "symbol": "2367",
-      "name": "燿華",
-      "close": 45.35,
-      "change": 4.1,
-      "change_pct": 9.94,
-      "volume": 53922370,
-      "turnover": 2404032693
+      "symbol": "6213",
+      "name": "聯茂",
+      "close": 567,
+      "change": 51,
+      "change_pct": 9.88,
+      "volume": 24243931,
+      "turnover": 13342027289
     },
     {
-      "symbol": "6443",
-      "name": "元晶",
-      "close": 28.85,
-      "change": 2.6,
-      "change_pct": 9.9,
-      "volume": 53217829,
-      "turnover": 1516356463
+      "symbol": "2408",
+      "name": "南亞科",
+      "close": 369,
+      "change": 11.5,
+      "change_pct": 3.22,
+      "volume": 36656559,
+      "turnover": 13274498910
     },
     {
-      "symbol": "8996",
-      "name": "高力",
-      "close": 1220,
-      "change": 110,
-      "change_pct": 9.91,
-      "volume": 1206092,
-      "turnover": 1471432240
+      "symbol": "8046",
+      "name": "南電",
+      "close": 787,
+      "change": 54,
+      "change_pct": 7.37,
+      "volume": 16688566,
+      "turnover": 12997188041
     },
     {
-      "symbol": "4526",
-      "name": "東台",
-      "close": 42.65,
-      "change": 3.85,
-      "change_pct": 9.92,
-      "volume": 28415631,
-      "turnover": 1187668162
+      "symbol": "2368",
+      "name": "金像電",
+      "close": 958,
+      "change": 37,
+      "change_pct": 4.02,
+      "volume": 12894323,
+      "turnover": 12097131809
     },
     {
-      "symbol": "3518",
-      "name": "柏騰",
-      "close": 35.3,
-      "change": 3.2,
-      "change_pct": 9.97,
-      "volume": 5515015,
-      "turnover": 191956513
+      "symbol": "3167",
+      "name": "大量",
+      "close": 738,
+      "change": 67,
+      "change_pct": 9.99,
+      "volume": 5304523,
+      "turnover": 3832379953
     },
     {
-      "symbol": "6282",
-      "name": "康舒",
-      "close": 38.1,
-      "change": 3.45,
+      "symbol": "2492",
+      "name": "華新科",
+      "close": 270.5,
+      "change": 24.5,
       "change_pct": 9.96,
-      "volume": 4782374,
-      "turnover": 182208337
+      "volume": 12321723,
+      "turnover": 3252606751
     },
     {
-      "symbol": "6873",
-      "name": "泓德能源",
-      "close": 42.8,
-      "change": 3.85,
-      "change_pct": 9.88,
-      "volume": 1273961,
-      "turnover": 53438689
+      "symbol": "8021",
+      "name": "尖點",
+      "close": 324.5,
+      "change": 29.5,
+      "change_pct": 10,
+      "volume": 6401519,
+      "turnover": 2028492875
     },
     {
-      "symbol": "6695",
-      "name": "芯鼎",
-      "close": 49.4,
+      "symbol": "7765",
+      "name": "中華資安",
+      "close": 369,
+      "change": 33.5,
+      "change_pct": 9.99,
+      "volume": 2881597,
+      "turnover": 1028312201
+    },
+    {
+      "symbol": "4927",
+      "name": "泰鼎-KY",
+      "close": 49,
       "change": 4.45,
-      "change_pct": 9.9,
-      "volume": 840234,
-      "turnover": 40320455
+      "change_pct": 9.99,
+      "volume": 10399340,
+      "turnover": 496796256
     },
     {
-      "symbol": "7827",
-      "name": "漢康-KY創",
-      "close": 73.2,
-      "change": 6.6,
-      "change_pct": 9.91,
-      "volume": 423697,
-      "turnover": 30205348
+      "symbol": "2328",
+      "name": "廣宇",
+      "close": 43.65,
+      "change": 3.95,
+      "change_pct": 9.95,
+      "volume": 4304599,
+      "turnover": 181668053
     },
     {
-      "symbol": "6908",
-      "name": "宏碁遊戲-創",
-      "close": 33.45,
-      "change": 3,
-      "change_pct": 9.85,
-      "volume": 597157,
-      "turnover": 19803168
+      "symbol": "3022",
+      "name": "威強電",
+      "close": 74.9,
+      "change": 6.8,
+      "change_pct": 9.99,
+      "volume": 2262292,
+      "turnover": 165954760
     },
     {
-      "symbol": "2239",
-      "name": "英利-KY",
-      "close": 13.6,
-      "change": -1.45,
-      "change_pct": -9.63,
-      "volume": 547442,
-      "turnover": 7581061
+      "symbol": "2072",
+      "name": "世紀能源",
+      "close": 80.5,
+      "change": 7.3,
+      "change_pct": 9.97,
+      "volume": 1085081,
+      "turnover": 85113652
     },
     {
-      "symbol": "6550",
-      "name": "北極星藥業-KY",
-      "close": 13.35,
-      "change": 1.2,
-      "change_pct": 9.88,
-      "volume": 299028,
-      "turnover": 3991989
+      "symbol": "1623",
+      "name": "大東電",
+      "close": 165,
+      "change": 15,
+      "change_pct": 10,
+      "volume": 198187,
+      "turnover": 31637955
     },
     {
-      "symbol": "7835",
-      "name": "永悅健康-創",
-      "close": 12.85,
-      "change": 1.15,
-      "change_pct": 9.83,
-      "volume": 235313,
-      "turnover": 2585172
+      "symbol": "2236",
+      "name": "百達-KY",
+      "close": 91.6,
+      "change": 8.3,
+      "change_pct": 9.96,
+      "volume": 297428,
+      "turnover": 26650359
     },
     {
-      "symbol": "6272",
-      "name": "驊陞",
-      "close": 21.8,
-      "change": 1.95,
-      "change_pct": 9.82,
-      "volume": 69792,
-      "turnover": 1521461
+      "symbol": "02001L",
+      "name": "富邦蘋果正二N",
+      "close": 91.8,
+      "change": 9,
+      "change_pct": 10.87,
+      "volume": 183000,
+      "turnover": 16335150
+    },
+    {
+      "symbol": "7740",
+      "name": "熙特爾-創",
+      "close": 69.3,
+      "change": 6.3,
+      "change_pct": 10,
+      "volume": 205985,
+      "turnover": 13929421
+    },
+    {
+      "symbol": "7812",
+      "name": "稜研科技*-創",
+      "close": 45.75,
+      "change": 4.15,
+      "change_pct": 9.98,
+      "volume": 97379,
+      "turnover": 4316518
+    },
+    {
+      "symbol": "3419",
+      "name": "譁裕",
+      "close": 9.71,
+      "change": 0.88,
+      "change_pct": 9.97,
+      "volume": 242976,
+      "turnover": 2309796
     },
     {
       "symbol": "8466",
       "name": "美吉吉-KY",
-      "close": 16,
-      "change": 1.45,
-      "change_pct": 9.97,
-      "volume": 25588,
-      "turnover": 409408
+      "close": 17.6,
+      "change": 1.6,
+      "change_pct": 10,
+      "volume": 84749,
+      "turnover": 1491580
     }
   ]
 }
