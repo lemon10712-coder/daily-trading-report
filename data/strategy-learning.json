@@ -2758,15 +2758,38 @@
           "affected_symbols": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "recorded_at": "2026-12-08T06:20:37.762Z",
+      "reviewed_symbols": 15,
+      "average_score": 76,
+      "verdict": "推薦與策略整體正確",
+      "direction_correct": 13,
+      "direction_wrong": 0,
+      "main_pick_count": 3,
+      "main_pick_triggered": 3,
+      "main_pick_wins": 1,
+      "main_pick_losses": 2,
+      "lessons": [
+        {
+          "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
+          "affected_symbols": 15
+        },
+        {
+          "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "affected_symbols": 6
+        }
+      ]
     }
   ],
   "recurring_lessons": [
     {
       "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
-      "occurrence_days": 82,
-      "affected_symbols_total": 1181,
+      "occurrence_days": 83,
+      "affected_symbols_total": 1196,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "eligible_for_review"
     },
     {
@@ -2779,10 +2802,10 @@
     },
     {
       "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-      "occurrence_days": 79,
-      "affected_symbols_total": 433,
+      "occurrence_days": 80,
+      "affected_symbols_total": 439,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "eligible_for_review"
     },
     {
@@ -2819,15 +2842,15 @@
     }
   ],
   "summary": {
-    "trading_days": 87,
-    "average_strategy_score": 43.9,
-    "total_reviewed_symbols": 1203,
-    "main_pick_count": 187,
-    "main_pick_triggered": 97,
-    "main_pick_wins": 38,
-    "main_pick_losses": 59,
-    "direction_correct": 471,
+    "trading_days": 88,
+    "average_strategy_score": 44.3,
+    "total_reviewed_symbols": 1218,
+    "main_pick_count": 190,
+    "main_pick_triggered": 100,
+    "main_pick_wins": 39,
+    "main_pick_losses": 61,
+    "direction_correct": 484,
     "direction_wrong": 598
   },
-  "updated_at": "2026-12-07T06:20:36.139Z"
+  "updated_at": "2026-12-08T06:20:37.763Z"
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "methodology": "one-minute entry/exit sequence plus recommendation, selection, direction, entry and risk-quality review; same-bar ambiguity uses conservative stop",
-  "date": "2026-12-07",
-  "generated_at": "2026/12/7 下午2:20:32",
-  "price_snapshot_at": "Yahoo Finance 1303.TW 1m",
+  "date": "2026-12-08",
+  "generated_at": "2026/12/8 下午2:20:34",
+  "price_snapshot_at": "Yahoo Finance 2408.TW 1m",
   "cost_assumptions": {
     "commissionRate": 0.001425,
     "sellTaxRate": 0.0015,
@@ -11,152 +11,205 @@
   },
   "picks": {
     "recommendation_0": {
-      "symbol": "1303",
-      "name": "南亞",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 237,
-      "entry_mid": 265,
-      "stop_loss": 259,
-      "take_profit": 271,
-      "target": 280.5,
-      "intraday_source": "Yahoo Finance 1303.TW 1m",
+      "symbol": "2408",
+      "name": "南亞科",
+      "status": "stop_loss",
+      "label": "❌ 觸及停損",
+      "entry_triggered": true,
+      "entry_time": "09:25",
+      "entry_price": 336,
+      "exit_time": "09:36",
+      "average_exit": 330.75,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 332.5,
+          "time": "09:25",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 329,
+          "time": "09:36",
+          "reason": "stop_loss"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -1.56,
+      "gross_pct": -1.56,
+      "net_pct": -1.99,
+      "transaction_cost_pct": 0.43,
+      "close": 328.5,
+      "entry_mid": 336.5,
+      "stop_loss": 329,
+      "early_stop": 332.5,
+      "take_profit": 344,
+      "target": 356,
+      "intraday_source": "Yahoo Finance 2408.TW 1m",
       "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "停損有執行，但策略失敗",
         "market": {
-          "open": 252.5,
-          "high": 254.5,
-          "low": 237,
-          "close": 237,
-          "close_pct": -6.14,
-          "upside_pct": 0.79,
-          "downside_pct": -6.14,
-          "range_pct": 7.38
+          "open": 323,
+          "high": 336.5,
+          "low": 314.5,
+          "close": 328.5,
+          "close_pct": 1.7,
+          "upside_pct": 4.18,
+          "downside_pct": -2.63,
+          "range_pct": 7
         },
         "planned_risk_reward": 1,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -6.14%，最大下行 -6.14%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "做多方向成立：最大上行 4.18%，收盤相對開盤 1.7%",
+          "計畫風報比僅 1，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     },
     "recommendation_1": {
-      "symbol": "2408",
-      "name": "南亞科",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 334,
-      "entry_mid": 361.25,
-      "stop_loss": 353,
-      "take_profit": 369.5,
-      "target": 382,
-      "intraday_source": "Yahoo Finance 2408.TW 1m",
+      "symbol": "2327",
+      "name": "國巨*",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:11",
+      "entry_price": 363.25,
+      "exit_time": "10:00",
+      "average_exit": 365.25,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 359,
+          "time": "09:11",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 371.5,
+          "time": "10:00",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 0.55,
+      "gross_pct": 0.55,
+      "net_pct": 0.11,
+      "transaction_cost_pct": 0.44,
+      "close": 358,
+      "entry_mid": 363.25,
+      "stop_loss": 355,
+      "early_stop": 359,
+      "take_profit": 371.5,
+      "target": 384.5,
+      "intraday_source": "Yahoo Finance 2327.TW 1m",
       "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
         "market": {
-          "open": 350,
-          "high": 352,
-          "low": 323.5,
-          "close": 334,
-          "close_pct": -4.57,
-          "upside_pct": 0.57,
-          "downside_pct": -7.57,
-          "range_pct": 8.81
+          "open": 355,
+          "high": 373,
+          "low": 350.5,
+          "close": 358,
+          "close_pct": 0.85,
+          "upside_pct": 5.07,
+          "downside_pct": -1.27,
+          "range_pct": 6.42
         },
         "planned_risk_reward": 1,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -4.57%，最大下行 -7.57%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "做多方向成立：最大上行 5.07%，收盤相對開盤 0.85%",
+          "計畫風報比僅 1，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     },
     "recommendation_2": {
-      "symbol": "2327",
-      "name": "國巨*",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 360.5,
-      "entry_mid": 387,
-      "stop_loss": 378,
-      "take_profit": 395.5,
-      "target": 409.5,
-      "intraday_source": "Yahoo Finance 2327.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 370,
-          "high": 373,
-          "low": 350,
-          "close": 360.5,
-          "close_pct": -2.57,
-          "upside_pct": 0.81,
-          "downside_pct": -5.41,
-          "range_pct": 6.57
+      "symbol": "1303",
+      "name": "南亞",
+      "status": "stop_loss",
+      "label": "❌ 觸及停損",
+      "entry_triggered": true,
+      "entry_time": "09:11",
+      "entry_price": 238.75,
+      "exit_time": "12:07",
+      "average_exit": 234.75,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 236,
+          "time": "10:23",
+          "reason": "early_stop"
         },
-        "planned_risk_reward": 0.94,
+        {
+          "fraction": 0.5,
+          "price": 233.5,
+          "time": "12:07",
+          "reason": "stop_loss"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -1.68,
+      "gross_pct": -1.68,
+      "net_pct": -2.11,
+      "transaction_cost_pct": 0.43,
+      "close": 233.5,
+      "entry_mid": 238.75,
+      "stop_loss": 233.5,
+      "early_stop": 236,
+      "take_profit": 244,
+      "target": 252.5,
+      "intraday_source": "Yahoo Finance 1303.TW 1m",
+      "quality_review": {
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "停損有執行，但策略失敗",
+        "market": {
+          "open": 229.5,
+          "high": 243.5,
+          "low": 228,
+          "close": 233.5,
+          "close_pct": 1.74,
+          "upside_pct": 6.1,
+          "downside_pct": -0.65,
+          "range_pct": 6.8
+        },
+        "planned_risk_reward": 1,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -2.57%，最大下行 -5.41%",
-          "計畫風報比僅 0.94，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "做多方向成立：最大上行 6.1%，收盤相對開盤 1.74%",
+          "計畫風報比僅 1，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     }
@@ -165,56 +218,202 @@
     {
       "symbol": "2330",
       "name": "台積電",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 2140,
-      "entry_mid": 2277.5,
-      "stop_loss": 2225,
-      "take_profit": 2330,
-      "target": 2410,
+      "status": "down_no_stop",
+      "label": "🟠 下跌但未達停損",
+      "entry_triggered": true,
+      "entry_time": "10:30",
+      "entry_price": 2150,
+      "exit_time": "13:30",
+      "average_exit": 2130,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 2130,
+          "time": "11:10",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 2130,
+          "time": "13:30",
+          "reason": "close"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -0.93,
+      "gross_pct": -0.93,
+      "net_pct": -1.36,
+      "transaction_cost_pct": 0.43,
+      "close": 2130,
+      "entry_mid": 2155,
+      "stop_loss": 2110,
+      "early_stop": 2130,
+      "take_profit": 2205,
+      "target": 2280,
       "intraday_source": "Yahoo Finance 2330.TW 1m",
       "quality_review": {
         "score": 30,
         "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
+        "selection": "普通",
+        "direction": "混合",
+        "entry": "有成交但位置不佳",
+        "risk": "收盤出場仍虧損，停損／時效需調整",
         "market": {
-          "open": 2215,
-          "high": 2235,
-          "low": 2140,
-          "close": 2140,
-          "close_pct": -3.39,
-          "upside_pct": 0.9,
-          "downside_pct": -3.39,
-          "range_pct": 4.44
+          "open": 2125,
+          "high": 2150,
+          "low": 2105,
+          "close": 2130,
+          "close_pct": 0.24,
+          "upside_pct": 1.18,
+          "downside_pct": -0.94,
+          "range_pct": 2.14
         },
-        "planned_risk_reward": 1,
+        "planned_risk_reward": 1.11,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -3.39%，最大下行 -3.39%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "盤勢多空混合：最大上行 1.18%、最大下行 -0.94%",
+          "計畫風報比僅 1.11，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     },
     {
       "symbol": "2454",
       "name": "聯發科",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:02",
+      "entry_price": 3745,
+      "exit_time": "09:13",
+      "average_exit": 3772.5,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 3710,
+          "time": "09:02",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 3835,
+          "time": "09:13",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 0.73,
+      "gross_pct": 0.73,
+      "net_pct": 0.3,
+      "transaction_cost_pct": 0.44,
+      "close": 3775,
+      "entry_mid": 3752.5,
+      "stop_loss": 3670,
+      "early_stop": 3710,
+      "take_profit": 3835,
+      "target": 3970,
+      "intraday_source": "Yahoo Finance 2454.TW 1m",
+      "quality_review": {
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
+        "market": {
+          "open": 3705,
+          "high": 3865,
+          "low": 3660,
+          "close": 3775,
+          "close_pct": 1.89,
+          "upside_pct": 4.32,
+          "downside_pct": -1.21,
+          "range_pct": 5.6
+        },
+        "planned_risk_reward": 1,
+        "reasons": [
+          "做多方向成立：最大上行 4.32%，收盤相對開盤 1.89%",
+          "計畫風報比僅 1，低於 2"
+        ],
+        "improvements": [
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "2383",
+      "name": "台光電",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:12",
+      "entry_price": 4045,
+      "exit_time": "09:17",
+      "average_exit": 4145,
+      "exits": [
+        {
+          "fraction": 1,
+          "price": 4145,
+          "time": "09:17",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 2.47,
+      "gross_pct": 2.47,
+      "net_pct": 2.03,
+      "transaction_cost_pct": 0.44,
+      "close": 3980,
+      "entry_mid": 4055,
+      "stop_loss": 3965,
+      "early_stop": 4005,
+      "take_profit": 4145,
+      "target": 4290,
+      "intraday_source": "Yahoo Finance 2383.TW 1m",
+      "quality_review": {
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
+        "market": {
+          "open": 3835,
+          "high": 4145,
+          "low": 3825,
+          "close": 3980,
+          "close_pct": 3.78,
+          "upside_pct": 8.08,
+          "downside_pct": -0.26,
+          "range_pct": 8.37
+        },
+        "planned_risk_reward": 1,
+        "reasons": [
+          "做多方向成立：最大上行 8.08%，收盤相對開盤 3.78%",
+          "計畫風報比僅 1，低於 2"
+        ],
+        "improvements": [
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "0050",
+      "name": "元大台灣50",
       "status": "no_trade",
       "label": "⚪ 未觸發進場",
       "entry_triggered": false,
@@ -222,43 +421,101 @@
       "pct_vs_entry": null,
       "gross_pct": 0,
       "net_pct": 0,
-      "close": 3725,
-      "entry_mid": 3880,
-      "stop_loss": 3790,
-      "take_profit": 3965,
-      "target": 4110,
-      "intraday_source": "Yahoo Finance 2454.TW 1m",
+      "close": 91.3,
+      "entry_mid": 92.35,
+      "stop_loss": 90.3,
+      "take_profit": 94.4,
+      "target": 97.8,
+      "intraday_source": "Yahoo Finance 0050.TW 1m",
       "quality_review": {
-        "score": 30,
+        "score": 50,
         "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
+        "selection": "普通",
+        "direction": "混合",
+        "entry": "未成交，沒有明顯損失",
         "risk": "未成交，不適用",
         "market": {
-          "open": 3775,
-          "high": 3840,
-          "low": 3580,
-          "close": 3725,
-          "close_pct": -1.32,
-          "upside_pct": 1.72,
-          "downside_pct": -5.17,
-          "range_pct": 7.26
+          "open": 90.4,
+          "high": 92.05,
+          "low": 90,
+          "close": 91.3,
+          "close_pct": 1,
+          "upside_pct": 1.83,
+          "downside_pct": -0.44,
+          "range_pct": 2.28
         },
-        "planned_risk_reward": 0.94,
+        "planned_risk_reward": 1,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -1.32%，最大下行 -5.17%",
-          "計畫風報比僅 0.94，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "盤勢多空混合：最大上行 1.83%、最大下行 -0.44%",
+          "計畫風報比僅 1，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:07",
+      "entry_price": 4105,
+      "exit_time": "09:17",
+      "average_exit": 4210,
+      "exits": [
+        {
+          "fraction": 1,
+          "price": 4210,
+          "time": "09:17",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 2.56,
+      "gross_pct": 2.56,
+      "net_pct": 2.12,
+      "transaction_cost_pct": 0.44,
+      "close": 4150,
+      "entry_mid": 4115,
+      "stop_loss": 4025,
+      "early_stop": 4065,
+      "take_profit": 4210,
+      "target": 4355,
+      "intraday_source": "Yahoo Finance 3661.TW 1m",
+      "quality_review": {
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
+        "market": {
+          "open": 4005,
+          "high": 4250,
+          "low": 3910,
+          "close": 4150,
+          "close_pct": 3.62,
+          "upside_pct": 6.12,
+          "downside_pct": -2.37,
+          "range_pct": 8.7
+        },
+        "planned_risk_reward": 1.06,
+        "reasons": [
+          "做多方向成立：最大上行 6.12%，收盤相對開盤 3.62%",
+          "計畫風報比僅 1.06，低於 2"
+        ],
+        "improvements": [
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     },
@@ -272,43 +529,439 @@
       "pct_vs_entry": null,
       "gross_pct": 0,
       "net_pct": 0,
-      "close": 1080,
-      "entry_mid": 1207.5,
-      "stop_loss": 1180,
-      "take_profit": 1235,
-      "target": 1280,
+      "close": 1075,
+      "entry_mid": 1087.5,
+      "stop_loss": 1065,
+      "take_profit": 1110,
+      "target": 1150,
       "intraday_source": "Yahoo Finance 2308.TW 1m",
       "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
+        "score": 80,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "未成交",
         "risk": "未成交，不適用",
         "market": {
-          "open": 1160,
-          "high": 1165,
-          "low": 1080,
-          "close": 1080,
-          "close_pct": -6.9,
-          "upside_pct": 0.43,
-          "downside_pct": -6.9,
-          "range_pct": 7.87
+          "open": 1050,
+          "high": 1080,
+          "low": 1030,
+          "close": 1075,
+          "close_pct": 2.38,
+          "upside_pct": 2.86,
+          "downside_pct": -1.9,
+          "range_pct": 4.85
         },
         "planned_risk_reward": 1,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -6.9%，最大下行 -6.9%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "做多方向成立：最大上行 2.86%，收盤相對開盤 2.38%",
+          "計畫風報比僅 1，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "00631L",
+      "name": "元大台灣50正2",
+      "status": "down_no_stop",
+      "label": "🟠 下跌但未達停損",
+      "entry_triggered": true,
+      "entry_time": "09:40",
+      "entry_price": 24.8,
+      "exit_time": "13:30",
+      "average_exit": 24.64,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 24.6,
+          "time": "09:47",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 24.68,
+          "time": "13:30",
+          "reason": "close"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -0.65,
+      "gross_pct": -0.65,
+      "net_pct": -1.08,
+      "transaction_cost_pct": 0.43,
+      "close": 24.68,
+      "entry_mid": 24.88,
+      "stop_loss": 24.35,
+      "early_stop": 24.6,
+      "take_profit": 25.45,
+      "target": 26.9,
+      "intraday_source": "Yahoo Finance 00631L.TW 1m",
+      "quality_review": {
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "收盤出場仍虧損，停損／時效需調整",
+        "market": {
+          "open": 24.06,
+          "high": 25.04,
+          "low": 24.01,
+          "close": 24.68,
+          "close_pct": 2.58,
+          "upside_pct": 4.07,
+          "downside_pct": -0.21,
+          "range_pct": 4.29
+        },
+        "planned_risk_reward": 1.1,
+        "reasons": [
+          "做多方向成立：最大上行 4.07%，收盤相對開盤 2.58%",
+          "計畫風報比僅 1.1，低於 2"
+        ],
+        "improvements": [
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "3443",
+      "name": "創意",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:13",
+      "entry_price": 6507.5,
+      "exit_time": "09:17",
+      "average_exit": 6655,
+      "exits": [
+        {
+          "fraction": 1,
+          "price": 6655,
+          "time": "09:17",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 2.27,
+      "gross_pct": 2.27,
+      "net_pct": 1.82,
+      "transaction_cost_pct": 0.44,
+      "close": 6390,
+      "entry_mid": 6507.5,
+      "stop_loss": 6365,
+      "early_stop": 6430,
+      "take_profit": 6655,
+      "target": 6890,
+      "intraday_source": "Yahoo Finance 3443.TW 1m",
+      "quality_review": {
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
+        "market": {
+          "open": 6375,
+          "high": 6680,
+          "low": 6155,
+          "close": 6390,
+          "close_pct": 0.24,
+          "upside_pct": 4.78,
+          "downside_pct": -3.45,
+          "range_pct": 8.53
+        },
+        "planned_risk_reward": 1.04,
+        "reasons": [
+          "做多方向成立：最大上行 4.78%，收盤相對開盤 0.24%",
+          "計畫風報比僅 1.04，低於 2"
+        ],
+        "improvements": [
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "status": "stop_loss",
+      "label": "❌ 觸及停損",
+      "entry_triggered": true,
+      "entry_time": "09:25",
+      "entry_price": 336,
+      "exit_time": "09:36",
+      "average_exit": 330.75,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 332.5,
+          "time": "09:25",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 329,
+          "time": "09:36",
+          "reason": "stop_loss"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -1.56,
+      "gross_pct": -1.56,
+      "net_pct": -1.99,
+      "transaction_cost_pct": 0.43,
+      "close": 328.5,
+      "entry_mid": 336.5,
+      "stop_loss": 329,
+      "early_stop": 332.5,
+      "take_profit": 344,
+      "target": 356,
+      "intraday_source": "Yahoo Finance 2408.TW 1m",
+      "quality_review": {
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "停損有執行，但策略失敗",
+        "market": {
+          "open": 323,
+          "high": 336.5,
+          "low": 314.5,
+          "close": 328.5,
+          "close_pct": 1.7,
+          "upside_pct": 4.18,
+          "downside_pct": -2.63,
+          "range_pct": 7
+        },
+        "planned_risk_reward": 1,
+        "reasons": [
+          "做多方向成立：最大上行 4.18%，收盤相對開盤 1.7%",
+          "計畫風報比僅 1，低於 2"
+        ],
+        "improvements": [
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "2327",
+      "name": "國巨*",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:11",
+      "entry_price": 363.25,
+      "exit_time": "10:00",
+      "average_exit": 365.25,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 359,
+          "time": "09:11",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 371.5,
+          "time": "10:00",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 0.55,
+      "gross_pct": 0.55,
+      "net_pct": 0.11,
+      "transaction_cost_pct": 0.44,
+      "close": 358,
+      "entry_mid": 363.25,
+      "stop_loss": 355,
+      "early_stop": 359,
+      "take_profit": 371.5,
+      "target": 384.5,
+      "intraday_source": "Yahoo Finance 2327.TW 1m",
+      "quality_review": {
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
+        "market": {
+          "open": 355,
+          "high": 373,
+          "low": 350.5,
+          "close": 358,
+          "close_pct": 0.85,
+          "upside_pct": 5.07,
+          "downside_pct": -1.27,
+          "range_pct": 6.42
+        },
+        "planned_risk_reward": 1,
+        "reasons": [
+          "做多方向成立：最大上行 5.07%，收盤相對開盤 0.85%",
+          "計畫風報比僅 1，低於 2"
+        ],
+        "improvements": [
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "status": "stop_loss",
+      "label": "❌ 觸及停損",
+      "entry_triggered": true,
+      "entry_time": "09:11",
+      "entry_price": 238.75,
+      "exit_time": "12:07",
+      "average_exit": 234.75,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 236,
+          "time": "10:23",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 233.5,
+          "time": "12:07",
+          "reason": "stop_loss"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -1.68,
+      "gross_pct": -1.68,
+      "net_pct": -2.11,
+      "transaction_cost_pct": 0.43,
+      "close": 233.5,
+      "entry_mid": 238.75,
+      "stop_loss": 233.5,
+      "early_stop": 236,
+      "take_profit": 244,
+      "target": 252.5,
+      "intraday_source": "Yahoo Finance 1303.TW 1m",
+      "quality_review": {
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "停損有執行，但策略失敗",
+        "market": {
+          "open": 229.5,
+          "high": 243.5,
+          "low": 228,
+          "close": 233.5,
+          "close_pct": 1.74,
+          "upside_pct": 6.1,
+          "downside_pct": -0.65,
+          "range_pct": 6.8
+        },
+        "planned_risk_reward": 1,
+        "reasons": [
+          "做多方向成立：最大上行 6.1%，收盤相對開盤 1.74%",
+          "計畫風報比僅 1，低於 2"
+        ],
+        "improvements": [
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "6669",
+      "name": "緯穎",
+      "status": "take_profit",
+      "label": "✅ 達到停利點",
+      "entry_triggered": true,
+      "entry_time": "09:07",
+      "entry_price": 1450,
+      "exit_time": "09:13",
+      "average_exit": 1460,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 1435,
+          "time": "09:07",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 1485,
+          "time": "09:13",
+          "reason": "take_profit"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": 0.69,
+      "gross_pct": 0.69,
+      "net_pct": 0.25,
+      "transaction_cost_pct": 0.44,
+      "close": 1505,
+      "entry_mid": 1450,
+      "stop_loss": 1420,
+      "early_stop": 1435,
+      "take_profit": 1485,
+      "target": 1535,
+      "intraday_source": "Yahoo Finance 6669.TW 1m",
+      "quality_review": {
+        "score": 100,
+        "verdict": "正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "成功捕捉",
+        "risk": "風控有效",
+        "market": {
+          "open": 1435,
+          "high": 1525,
+          "low": 1405,
+          "close": 1505,
+          "close_pct": 4.88,
+          "upside_pct": 6.27,
+          "downside_pct": -2.09,
+          "range_pct": 8.54
+        },
+        "planned_risk_reward": 1.17,
+        "reasons": [
+          "做多方向成立：最大上行 6.27%，收盤相對開盤 4.88%",
+          "計畫風報比僅 1.17，低於 2"
+        ],
+        "improvements": [
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     },
@@ -322,233 +975,12 @@
       "pct_vs_entry": null,
       "gross_pct": 0,
       "net_pct": 0,
-      "close": 710,
-      "entry_mid": 794,
-      "stop_loss": 776,
-      "take_profit": 812,
-      "target": 840,
+      "close": 677,
+      "entry_mid": 715.5,
+      "stop_loss": 699,
+      "take_profit": 731,
+      "target": 758,
       "intraday_source": "Yahoo Finance 3037.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 731,
-          "high": 745,
-          "low": 710,
-          "close": 710,
-          "close_pct": -2.87,
-          "upside_pct": 1.92,
-          "downside_pct": -2.87,
-          "range_pct": 4.93
-        },
-        "planned_risk_reward": 1,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -2.87%，最大下行 -2.87%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 528,
-      "entry_mid": 590.5,
-      "stop_loss": 577,
-      "take_profit": 604,
-      "target": 625,
-      "intraday_source": "Yahoo Finance 6213.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 558,
-          "high": 566,
-          "low": 528,
-          "close": 528,
-          "close_pct": -5.38,
-          "upside_pct": 1.43,
-          "downside_pct": -5.38,
-          "range_pct": 7.2
-        },
-        "planned_risk_reward": 1,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -5.38%，最大下行 -5.38%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "2383",
-      "name": "台光電",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 4025,
-      "entry_mid": 4502.5,
-      "stop_loss": 4405,
-      "take_profit": 4605,
-      "target": 4770,
-      "intraday_source": "Yahoo Finance 2383.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 4240,
-          "high": 4315,
-          "low": 4025,
-          "close": 4025,
-          "close_pct": -5.07,
-          "upside_pct": 1.77,
-          "downside_pct": -5.07,
-          "range_pct": 7.2
-        },
-        "planned_risk_reward": 1.05,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -5.07%，最大下行 -5.07%",
-          "計畫風報比僅 1.05，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "status": "stop_loss",
-      "label": "❌ 觸及停損",
-      "entry_triggered": true,
-      "entry_time": "10:12",
-      "entry_price": 4240,
-      "exit_time": "10:40",
-      "average_exit": 4177.5,
-      "exits": [
-        {
-          "fraction": 0.5,
-          "price": 4200,
-          "time": "10:13",
-          "reason": "early_stop"
-        },
-        {
-          "fraction": 0.5,
-          "price": 4155,
-          "time": "10:40",
-          "reason": "stop_loss"
-        }
-      ],
-      "ambiguous": false,
-      "pct_vs_entry": -1.47,
-      "gross_pct": -1.47,
-      "net_pct": -1.9,
-      "transaction_cost_pct": 0.43,
-      "close": 4085,
-      "entry_mid": 4250,
-      "stop_loss": 4155,
-      "early_stop": 4200,
-      "take_profit": 4345,
-      "target": 4500,
-      "intraday_source": "Yahoo Finance 3661.TW 1m",
-      "quality_review": {
-        "score": 0,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "有成交但位置不佳",
-        "risk": "停損有執行，但策略失敗",
-        "market": {
-          "open": 4180,
-          "high": 4255,
-          "low": 3885,
-          "close": 4085,
-          "close_pct": -2.27,
-          "upside_pct": 1.79,
-          "downside_pct": -7.06,
-          "range_pct": 9.52
-        },
-        "planned_risk_reward": 1,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -2.27%，最大下行 -7.06%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "3443",
-      "name": "創意",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 6460,
-      "entry_mid": 6780,
-      "stop_loss": 6630,
-      "take_profit": 6930,
-      "target": 7180,
-      "intraday_source": "Yahoo Finance 3443.TW 1m",
       "quality_review": {
         "score": 80,
         "verdict": "正確",
@@ -557,409 +989,187 @@
         "entry": "未成交",
         "risk": "未成交，不適用",
         "market": {
-          "open": 6355,
-          "high": 6690,
-          "low": 6090,
-          "close": 6460,
-          "close_pct": 1.65,
-          "upside_pct": 5.27,
-          "downside_pct": -4.17,
-          "range_pct": 9.85
+          "open": 661,
+          "high": 695,
+          "low": 648,
+          "close": 677,
+          "close_pct": 2.42,
+          "upside_pct": 5.14,
+          "downside_pct": -1.97,
+          "range_pct": 7.25
         },
-        "planned_risk_reward": 1,
+        "planned_risk_reward": 0.94,
         "reasons": [
-          "做多方向成立：最大上行 5.27%，收盤相對開盤 1.65%",
-          "計畫風報比僅 1，低於 2"
+          "做多方向成立：最大上行 5.14%，收盤相對開盤 2.42%",
+          "計畫風報比僅 0.94，低於 2"
         ],
         "improvements": [
           "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     },
     {
-      "symbol": "1303",
-      "name": "南亞",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 237,
-      "entry_mid": 265,
-      "stop_loss": 259,
-      "take_profit": 271,
-      "target": 280.5,
-      "intraday_source": "Yahoo Finance 1303.TW 1m",
+      "symbol": "00981A",
+      "name": "主動統一台股增長",
+      "status": "up_no_exit",
+      "label": "🟡 上漲但未達停利",
+      "entry_triggered": true,
+      "entry_time": "09:14",
+      "entry_price": 21.4,
+      "exit_time": "13:30",
+      "average_exit": 21.31,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 21.2,
+          "time": "09:21",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 21.42,
+          "time": "13:30",
+          "reason": "close"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -0.42,
+      "gross_pct": -0.42,
+      "net_pct": -0.85,
+      "transaction_cost_pct": 0.43,
+      "close": 21.42,
+      "entry_mid": 21.45,
+      "stop_loss": 21,
+      "early_stop": 21.2,
+      "take_profit": 21.95,
+      "target": 22.75,
+      "intraday_source": "Yahoo Finance 00981A.TW 1m",
       "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "收盤出場仍虧損，停損／時效需調整",
         "market": {
-          "open": 252.5,
-          "high": 254.5,
-          "low": 237,
-          "close": 237,
-          "close_pct": -6.14,
-          "upside_pct": 0.79,
-          "downside_pct": -6.14,
-          "range_pct": 7.38
+          "open": 20.87,
+          "high": 21.62,
+          "low": 20.81,
+          "close": 21.42,
+          "close_pct": 2.64,
+          "upside_pct": 3.59,
+          "downside_pct": -0.29,
+          "range_pct": 3.89
+        },
+        "planned_risk_reward": 1.11,
+        "reasons": [
+          "做多方向成立：最大上行 3.59%，收盤相對開盤 2.64%",
+          "計畫風報比僅 1.11，低於 2"
+        ],
+        "improvements": [
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
+        ],
+        "sox_context": {
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
+        }
+      }
+    },
+    {
+      "symbol": "8046",
+      "name": "南電",
+      "status": "stop_loss",
+      "label": "❌ 觸及停損",
+      "entry_triggered": true,
+      "entry_time": "10:36",
+      "entry_price": 678,
+      "exit_time": "11:23",
+      "average_exit": 668.5,
+      "exits": [
+        {
+          "fraction": 0.5,
+          "price": 672,
+          "time": "10:39",
+          "reason": "early_stop"
+        },
+        {
+          "fraction": 0.5,
+          "price": 665,
+          "time": "11:23",
+          "reason": "stop_loss"
+        }
+      ],
+      "ambiguous": false,
+      "pct_vs_entry": -1.4,
+      "gross_pct": -1.4,
+      "net_pct": -1.83,
+      "transaction_cost_pct": 0.43,
+      "close": 663,
+      "entry_mid": 680,
+      "stop_loss": 665,
+      "early_stop": 672,
+      "take_profit": 695,
+      "target": 720,
+      "intraday_source": "Yahoo Finance 8046.TW 1m",
+      "quality_review": {
+        "score": 60,
+        "verdict": "部分正確",
+        "selection": "有效",
+        "direction": "正確",
+        "entry": "有成交但位置不佳",
+        "risk": "停損有執行，但策略失敗",
+        "market": {
+          "open": 641,
+          "high": 681,
+          "low": 626,
+          "close": 663,
+          "close_pct": 3.43,
+          "upside_pct": 6.24,
+          "downside_pct": -2.34,
+          "range_pct": 8.79
         },
         "planned_risk_reward": 1,
         "reasons": [
-          "做多方向錯誤：收盤相對開盤 -6.14%，最大下行 -6.14%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
+          "做多方向成立：最大上行 6.24%，收盤相對開盤 3.43%",
+          "計畫風報比僅 1，低於 2"
         ],
         "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
+          "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "調整進場、停損或第一停利，使計畫風報比至少 2"
         ],
         "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 334,
-      "entry_mid": 361.25,
-      "stop_loss": 353,
-      "take_profit": 369.5,
-      "target": 382,
-      "intraday_source": "Yahoo Finance 2408.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 350,
-          "high": 352,
-          "low": 323.5,
-          "close": 334,
-          "close_pct": -4.57,
-          "upside_pct": 0.57,
-          "downside_pct": -7.57,
-          "range_pct": 8.81
-        },
-        "planned_risk_reward": 1,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -4.57%，最大下行 -7.57%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "3189",
-      "name": "景碩",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 520,
-      "entry_mid": 581.5,
-      "stop_loss": 568,
-      "take_profit": 594,
-      "target": 615,
-      "intraday_source": "Yahoo Finance 3189.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 546,
-          "high": 550,
-          "low": 520,
-          "close": 520,
-          "close_pct": -4.76,
-          "upside_pct": 0.73,
-          "downside_pct": -4.76,
-          "range_pct": 5.77
-        },
-        "planned_risk_reward": 0.93,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -4.76%，最大下行 -4.76%",
-          "計畫風報比僅 0.93，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨*",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 360.5,
-      "entry_mid": 387,
-      "stop_loss": 378,
-      "take_profit": 395.5,
-      "target": 409.5,
-      "intraday_source": "Yahoo Finance 2327.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 370,
-          "high": 373,
-          "low": 350,
-          "close": 360.5,
-          "close_pct": -2.57,
-          "upside_pct": 0.81,
-          "downside_pct": -5.41,
-          "range_pct": 6.57
-        },
-        "planned_risk_reward": 0.94,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -2.57%，最大下行 -5.41%",
-          "計畫風報比僅 0.94，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 542,
-      "entry_mid": 583.5,
-      "stop_loss": 570,
-      "take_profit": 596,
-      "target": 617,
-      "intraday_source": "Yahoo Finance 3711.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 554,
-          "high": 560,
-          "low": 527,
-          "close": 542,
-          "close_pct": -2.17,
-          "upside_pct": 1.08,
-          "downside_pct": -4.87,
-          "range_pct": 6.26
-        },
-        "planned_risk_reward": 0.93,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -2.17%，最大下行 -4.87%",
-          "計畫風報比僅 0.93，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "2368",
-      "name": "金像電",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 782,
-      "entry_mid": 874.5,
-      "stop_loss": 855,
-      "take_profit": 894,
-      "target": 925,
-      "intraday_source": "Yahoo Finance 2368.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 828,
-          "high": 848,
-          "low": 782,
-          "close": 782,
-          "close_pct": -5.56,
-          "upside_pct": 2.42,
-          "downside_pct": -5.56,
-          "range_pct": 8.44
-        },
-        "planned_risk_reward": 1,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -5.56%，最大下行 -5.56%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
-        }
-      }
-    },
-    {
-      "symbol": "00631L",
-      "name": "元大台灣50正2",
-      "status": "no_trade",
-      "label": "⚪ 未觸發進場",
-      "entry_triggered": false,
-      "no_trade_reason": "price_never_touched_entry",
-      "pct_vs_entry": null,
-      "gross_pct": 0,
-      "net_pct": 0,
-      "close": 24.7,
-      "entry_mid": 27.58,
-      "stop_loss": 26.95,
-      "take_profit": 28.2,
-      "target": 29.85,
-      "intraday_source": "Yahoo Finance 00631L.TW 1m",
-      "quality_review": {
-        "score": 30,
-        "verdict": "需要改善",
-        "selection": "不佳",
-        "direction": "錯誤",
-        "entry": "成功避開下跌",
-        "risk": "未成交，不適用",
-        "market": {
-          "open": 26.16,
-          "high": 26.19,
-          "low": 24.7,
-          "close": 24.7,
-          "close_pct": -5.58,
-          "upside_pct": 0.11,
-          "downside_pct": -5.58,
-          "range_pct": 6.03
-        },
-        "planned_risk_reward": 1,
-        "reasons": [
-          "做多方向錯誤：收盤相對開盤 -5.58%，最大下行 -5.58%",
-          "計畫風報比僅 1，低於 2",
-          "參考：美股費城半導體指數(SOX)最近一個交易日(2026-12-04)收盤下跌 6.4%，方向誤判可能與類股系統性外溢有關，非純粹選股邏輯錯誤"
-        ],
-        "improvements": [
-          "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-          "調整進場、停損或第一停利，使計畫風報比至少 2",
-          "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位"
-        ],
-        "sox_context": {
-          "session_date": "2026-12-04",
-          "change_pct": -6.4
+          "session_date": "2026-12-07",
+          "change_pct": -3.96
         }
       }
     }
   ],
   "sox_context": {
-    "session_date": "2026-12-04",
-    "change_pct": -6.4
+    "session_date": "2026-12-07",
+    "change_pct": -3.96
   },
   "strategy_review": {
     "reviewed_symbols": 15,
-    "average_score": 31.3,
-    "verdict": "整體需要改善",
-    "correct_count": 1,
-    "needs_improvement_count": 14,
+    "average_score": 76,
+    "verdict": "推薦與策略整體正確",
+    "correct_count": 8,
+    "needs_improvement_count": 2,
     "priority_improvements": [
       {
         "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
         "affected_count": 15
       },
       {
-        "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-        "affected_count": 14
-      },
-      {
-        "rule": "候選股屬於半導體/AI供應鏈類股時，開盤前查一次美股SOX指數走勢，大跌/大漲時調降信心度或縮小部位",
-        "affected_count": 14
-      },
-      {
         "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-        "affected_count": 1
+        "affected_count": 6
       }
     ],
     "scoring_note": "0-100；綜合方向、當沖波動、進場捕捉與交易結果。未成交不直接算虧損。"
   },
-  "narrative": "南亞（1303）：⚪ 未觸發進場\n南亞科（2408）：⚪ 未觸發進場\n國巨*（2327）：⚪ 未觸發進場\n總評：推薦 3 檔，實際觸發 0 檔，未進場 3 檔；獲利 0、虧損 0。\n策略品質：整體需要改善，平均 31.3 分。"
+  "narrative": "南亞科（2408）：❌ 觸及停損，淨報酬 -1.99%\n國巨*（2327）：✅ 達到停利點，淨報酬 0.11%\n南亞（1303）：❌ 觸及停損，淨報酬 -2.11%\n總評：推薦 3 檔，實際觸發 3 檔，未進場 0 檔；獲利 1、虧損 2。\n策略品質：推薦與策略整體正確，平均 76 分。"
 }
