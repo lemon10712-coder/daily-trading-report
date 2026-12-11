@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/11 下午12:20:56",
-  "updated_at_iso": "2026-12-11T04:20:56.590Z",
+  "updated_at": "2026/12/11 下午12:25:59",
+  "updated_at_iso": "2026-12-11T04:25:59.357Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -16,15 +16,15 @@
       "stale": false
     },
     "1802": {
-      "price": 61.3,
-      "change_pct": -5.11,
+      "price": 61.1,
+      "change_pct": -5.42,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "2308": {
-      "price": 966,
-      "change_pct": -7.56,
-      "source": "twse_mis",
+      "price": 951,
+      "change_pct": -9,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "2330": {
@@ -34,8 +34,8 @@
       "stale": false
     },
     "2345": {
-      "price": 1555,
-      "change_pct": -7.72,
+      "price": 1550,
+      "change_pct": -8.01,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -52,9 +52,9 @@
       "stale": false
     },
     "2408": {
-      "price": 305,
-      "change_pct": -6.15,
-      "source": "yahoo_finance_tw",
+      "price": 302.5,
+      "change_pct": -6.92,
+      "source": "twse_mis",
       "stale": false
     },
     "2454": {
@@ -66,13 +66,13 @@
     "3037": {
       "price": 604,
       "change_pct": -9.99,
-      "source": "twse_mis",
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "3189": {
       "price": 427.5,
       "change_pct": -10,
-      "source": "twse_mis",
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "3443": {
@@ -82,8 +82,8 @@
       "stale": false
     },
     "3661": {
-      "price": 3795,
-      "change_pct": -8.77,
+      "price": 3790,
+      "change_pct": -8.89,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -94,9 +94,9 @@
       "stale": false
     },
     "00631L": {
-      "price": 22,
-      "change_pct": -10.46,
-      "source": "twse_mis",
+      "price": 21.74,
+      "change_pct": -11.52,
+      "source": "yahoo_finance_tw",
       "stale": false
     }
   }
