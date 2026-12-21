@@ -3045,31 +3045,62 @@
           "affected_symbols": 10
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "recorded_at": "2026-12-21T06:20:40.627Z",
+      "reviewed_symbols": 15,
+      "average_score": 67.3,
+      "verdict": "部分正確，需調整",
+      "direction_correct": 10,
+      "direction_wrong": 5,
+      "main_pick_count": 5,
+      "main_pick_triggered": 4,
+      "main_pick_wins": 4,
+      "main_pick_losses": 0,
+      "lessons": [
+        {
+          "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
+          "affected_symbols": 15
+        },
+        {
+          "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
+          "affected_symbols": 5
+        },
+        {
+          "rule": "保留拉回價，但增加突破回測後的小部位 B 計畫，禁止直接追價",
+          "affected_symbols": 3
+        },
+        {
+          "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "affected_symbols": 2
+        }
+      ]
     }
   ],
   "recurring_lessons": [
     {
       "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
-      "occurrence_days": 91,
-      "affected_symbols_total": 1316,
+      "occurrence_days": 92,
+      "affected_symbols_total": 1331,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "status": "eligible_for_review"
     },
     {
       "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-      "occurrence_days": 90,
-      "affected_symbols_total": 665,
+      "occurrence_days": 91,
+      "affected_symbols_total": 670,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "status": "eligible_for_review"
     },
     {
       "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-      "occurrence_days": 87,
-      "affected_symbols_total": 478,
+      "occurrence_days": 88,
+      "affected_symbols_total": 480,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "status": "eligible_for_review"
     },
     {
@@ -3081,19 +3112,19 @@
       "status": "eligible_for_review"
     },
     {
+      "rule": "保留拉回價，但增加突破回測後的小部位 B 計畫，禁止直接追價",
+      "occurrence_days": 42,
+      "affected_symbols_total": 138,
+      "first_seen": "2026-07-22",
+      "last_seen": "2026-12-21",
+      "status": "eligible_for_review"
+    },
+    {
       "rule": "候選股加入預估振幅與早盤量能門檻，振幅不足時降級為觀察股",
       "occurrence_days": 42,
       "affected_symbols_total": 68,
       "first_seen": "2026-07-31",
       "last_seen": "2026-12-15",
-      "status": "eligible_for_review"
-    },
-    {
-      "rule": "保留拉回價，但增加突破回測後的小部位 B 計畫，禁止直接追價",
-      "occurrence_days": 41,
-      "affected_symbols_total": 135,
-      "first_seen": "2026-07-22",
-      "last_seen": "2026-12-17",
       "status": "eligible_for_review"
     },
     {
@@ -3106,15 +3137,15 @@
     }
   ],
   "summary": {
-    "trading_days": 96,
-    "average_strategy_score": 44.1,
-    "total_reviewed_symbols": 1338,
-    "main_pick_count": 221,
-    "main_pick_triggered": 118,
-    "main_pick_wins": 44,
+    "trading_days": 97,
+    "average_strategy_score": 44.4,
+    "total_reviewed_symbols": 1353,
+    "main_pick_count": 226,
+    "main_pick_triggered": 122,
+    "main_pick_wins": 48,
     "main_pick_losses": 74,
-    "direction_correct": 526,
-    "direction_wrong": 665
+    "direction_correct": 536,
+    "direction_wrong": 670
   },
-  "updated_at": "2026-12-18T06:20:55.534Z"
+  "updated_at": "2026-12-21T06:20:40.628Z"
 }
