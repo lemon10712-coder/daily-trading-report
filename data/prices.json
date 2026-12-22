@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/22 上午10:34:43",
-  "updated_at_iso": "2026-12-22T02:34:43.760Z",
+  "updated_at": "2026/12/22 上午10:36:54",
+  "updated_at_iso": "2026-12-22T02:36:54.138Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -10,8 +10,8 @@
   },
   "prices": {
     "1303": {
-      "price": 202,
-      "change_pct": 0.5,
+      "price": 201.5,
+      "change_pct": 0.25,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -22,8 +22,8 @@
       "stale": false
     },
     "2330": {
-      "price": 2170,
-      "change_pct": -1.14,
+      "price": 2175,
+      "change_pct": -0.91,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -46,9 +46,9 @@
       "stale": false
     },
     "2464": {
-      "price": 192.5,
-      "change_pct": -1.53,
-      "source": "twse_mis",
+      "price": 194,
+      "change_pct": -0.77,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "2891": {
@@ -58,8 +58,8 @@
       "stale": false
     },
     "3037": {
-      "price": 631,
-      "change_pct": -3.07,
+      "price": 628,
+      "change_pct": -3.53,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -70,21 +70,21 @@
       "stale": false
     },
     "3661": {
-      "price": 4745,
-      "change_pct": 1.06,
+      "price": 4750,
+      "change_pct": 1.17,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "6213": {
-      "price": 456.5,
-      "change_pct": -0.44,
-      "source": "twse_mis",
+      "price": 462,
+      "change_pct": 0.76,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "6285": {
-      "price": 285.5,
-      "change_pct": 3.07,
-      "source": "twse_mis",
+      "price": 290,
+      "change_pct": 4.69,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "6669": {
@@ -94,8 +94,8 @@
       "stale": false
     },
     "0050": {
-      "price": 92,
-      "change_pct": -1.23,
+      "price": 92.2,
+      "change_pct": -1.02,
       "source": "twse_mis",
       "stale": false
     }
