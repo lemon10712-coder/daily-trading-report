@@ -3130,31 +3130,62 @@
           "affected_symbols": 7
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "recorded_at": "2026-12-24T06:20:43.334Z",
+      "reviewed_symbols": 15,
+      "average_score": 44,
+      "verdict": "整體需要改善",
+      "direction_correct": 5,
+      "direction_wrong": 6,
+      "main_pick_count": 3,
+      "main_pick_triggered": 3,
+      "main_pick_wins": 0,
+      "main_pick_losses": 3,
+      "lessons": [
+        {
+          "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
+          "affected_symbols": 15
+        },
+        {
+          "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
+          "affected_symbols": 6
+        },
+        {
+          "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "affected_symbols": 6
+        },
+        {
+          "rule": "保留拉回價，但增加突破回測後的小部位 B 計畫，禁止直接追價",
+          "affected_symbols": 2
+        }
+      ]
     }
   ],
   "recurring_lessons": [
     {
       "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
-      "occurrence_days": 94,
-      "affected_symbols_total": 1361,
+      "occurrence_days": 95,
+      "affected_symbols_total": 1376,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "status": "eligible_for_review"
     },
     {
       "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-      "occurrence_days": 93,
-      "affected_symbols_total": 695,
+      "occurrence_days": 94,
+      "affected_symbols_total": 701,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "status": "eligible_for_review"
     },
     {
       "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-      "occurrence_days": 90,
-      "affected_symbols_total": 493,
+      "occurrence_days": 91,
+      "affected_symbols_total": 499,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "status": "eligible_for_review"
     },
     {
@@ -3167,10 +3198,10 @@
     },
     {
       "rule": "保留拉回價，但增加突破回測後的小部位 B 計畫，禁止直接追價",
-      "occurrence_days": 42,
-      "affected_symbols_total": 138,
+      "occurrence_days": 43,
+      "affected_symbols_total": 140,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-24",
       "status": "eligible_for_review"
     },
     {
@@ -3191,15 +3222,15 @@
     }
   ],
   "summary": {
-    "trading_days": 99,
+    "trading_days": 100,
     "average_strategy_score": 44,
-    "total_reviewed_symbols": 1383,
-    "main_pick_count": 236,
-    "main_pick_triggered": 131,
+    "total_reviewed_symbols": 1398,
+    "main_pick_count": 239,
+    "main_pick_triggered": 134,
     "main_pick_wins": 52,
-    "main_pick_losses": 79,
-    "direction_correct": 540,
-    "direction_wrong": 695
+    "main_pick_losses": 82,
+    "direction_correct": 545,
+    "direction_wrong": 701
   },
-  "updated_at": "2026-12-23T06:20:47.071Z"
+  "updated_at": "2026-12-24T06:20:43.334Z"
 }
