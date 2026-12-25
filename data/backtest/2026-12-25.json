@@ -1,0 +1,650 @@
+{
+  "schema_version": 3,
+  "methodology": "one-minute entry/exit sequence plus recommendation, selection, direction, entry and risk-quality review; same-bar ambiguity uses conservative stop",
+  "date": "2026-12-25",
+  "generated_at": "2026/12/25 下午2:20:40",
+  "price_snapshot_at": "Yahoo Finance 1m unavailable",
+  "cost_assumptions": {
+    "commissionRate": 0.001425,
+    "sellTaxRate": 0.0015,
+    "slippageRate": 0
+  },
+  "picks": {
+    "recommendation_0": {
+      "symbol": "1303",
+      "name": "南亞",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 185,
+      "stop_loss": 180.5,
+      "take_profit": 189,
+      "target": 195.5,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    "recommendation_1": {
+      "symbol": "2408",
+      "name": "南亞科",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 278.75,
+      "stop_loss": 272.5,
+      "take_profit": 285,
+      "target": 295,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    "recommendation_2": {
+      "symbol": "6285",
+      "name": "啟碁",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 284.25,
+      "stop_loss": 278,
+      "take_profit": 290.5,
+      "target": 300.5,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    "recommendation_3": {
+      "symbol": "8046",
+      "name": "南電",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 448.25,
+      "stop_loss": 438.5,
+      "take_profit": 458.5,
+      "target": 475,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    "recommendation_4": {
+      "symbol": "2313",
+      "name": "華通",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 172.25,
+      "stop_loss": 168.5,
+      "take_profit": 176,
+      "target": 182.5,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    }
+  },
+  "candidates": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 2080,
+      "stop_loss": 2035,
+      "take_profit": 2125,
+      "target": 2200,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "2454",
+      "name": "聯發科",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 3537.5,
+      "stop_loss": 3455,
+      "take_profit": 3615,
+      "target": 3745,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 536,
+      "stop_loss": 524,
+      "take_profit": 548,
+      "target": 567,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 185,
+      "stop_loss": 180.5,
+      "take_profit": 189,
+      "target": 195.5,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 4230,
+      "stop_loss": 4135,
+      "take_profit": 4325,
+      "target": 4480,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 278.75,
+      "stop_loss": 272.5,
+      "take_profit": 285,
+      "target": 295,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "6285",
+      "name": "啟碁",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 284.25,
+      "stop_loss": 278,
+      "take_profit": 290.5,
+      "target": 300.5,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "6669",
+      "name": "緯穎",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 1557.5,
+      "stop_loss": 1520,
+      "take_profit": 1590,
+      "target": 1645,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "2891",
+      "name": "中信金",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 55.65,
+      "stop_loss": 54.4,
+      "take_profit": 56.9,
+      "target": 58.9,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "3443",
+      "name": "創意",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 6075,
+      "stop_loss": 5940,
+      "take_profit": 6210,
+      "target": 6430,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "2383",
+      "name": "台光電",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 3112.5,
+      "stop_loss": 3045,
+      "take_profit": 3185,
+      "target": 3295,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "7765",
+      "name": "中華資安",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 680,
+      "stop_loss": 665,
+      "take_profit": 695,
+      "target": 720,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "8046",
+      "name": "南電",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 448.25,
+      "stop_loss": 438.5,
+      "take_profit": 458.5,
+      "target": 475,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 172.25,
+      "stop_loss": 168.5,
+      "take_profit": 176,
+      "target": 182.5,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    },
+    {
+      "symbol": "2308",
+      "name": "台達電",
+      "status": "no_trade",
+      "label": "⚪ 未觸發進場",
+      "entry_triggered": false,
+      "no_trade_reason": "missing_intraday_bars",
+      "pct_vs_entry": null,
+      "gross_pct": 0,
+      "net_pct": 0,
+      "close": null,
+      "entry_mid": 997.5,
+      "stop_loss": 975,
+      "take_profit": 1020,
+      "target": 1050,
+      "intraday_source": "Yahoo Finance 1m unavailable",
+      "quality_review": {
+        "score": null,
+        "verdict": "資料不足",
+        "selection": "無法評分",
+        "direction": "無法評分",
+        "entry": "無法評分",
+        "risk": "無法評分",
+        "reasons": [
+          "缺少分鐘線，不能判斷推薦品質"
+        ],
+        "improvements": [
+          "資料補齊前不得把這檔列入策略勝率"
+        ]
+      }
+    }
+  ],
+  "sox_context": {
+    "session_date": "2026-12-24",
+    "change_pct": -0.9
+  },
+  "strategy_review": {
+    "reviewed_symbols": 0,
+    "average_score": null,
+    "verdict": "整體需要改善",
+    "correct_count": 0,
+    "needs_improvement_count": 0,
+    "priority_improvements": [],
+    "scoring_note": "0-100；綜合方向、當沖波動、進場捕捉與交易結果。未成交不直接算虧損。"
+  },
+  "narrative": "南亞（1303）：⚪ 未觸發進場\n南亞科（2408）：⚪ 未觸發進場\n啟碁（6285）：⚪ 未觸發進場\n南電（8046）：⚪ 未觸發進場\n華通（2313）：⚪ 未觸發進場\n總評：推薦 5 檔，實際觸發 0 檔，未進場 5 檔；獲利 0、虧損 0。\n策略品質：整體需要改善，平均 null 分。"
+}

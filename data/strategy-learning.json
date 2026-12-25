@@ -3161,6 +3161,20 @@
           "affected_symbols": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "recorded_at": "2026-12-25T06:20:45.125Z",
+      "reviewed_symbols": 0,
+      "average_score": null,
+      "verdict": "整體需要改善",
+      "direction_correct": 0,
+      "direction_wrong": 0,
+      "main_pick_count": 5,
+      "main_pick_triggered": 0,
+      "main_pick_wins": 0,
+      "main_pick_losses": 0,
+      "lessons": []
     }
   ],
   "recurring_lessons": [
@@ -3222,15 +3236,15 @@
     }
   ],
   "summary": {
-    "trading_days": 100,
+    "trading_days": 101,
     "average_strategy_score": 44,
     "total_reviewed_symbols": 1398,
-    "main_pick_count": 239,
+    "main_pick_count": 244,
     "main_pick_triggered": 134,
     "main_pick_wins": 52,
     "main_pick_losses": 82,
     "direction_correct": 545,
     "direction_wrong": 701
   },
-  "updated_at": "2026-12-24T06:20:43.334Z"
+  "updated_at": "2026-12-25T06:20:45.126Z"
 }
