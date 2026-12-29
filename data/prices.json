@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/29 下午12:33:21",
-  "updated_at_iso": "2026-12-29T04:33:21.145Z",
+  "updated_at": "2026/12/29 下午12:36:43",
+  "updated_at_iso": "2026-12-29T04:36:43.015Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -10,8 +10,8 @@
   },
   "prices": {
     "1303": {
-      "price": 188,
-      "change_pct": 4.16,
+      "price": 188.5,
+      "change_pct": 4.43,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -24,18 +24,18 @@
     "2330": {
       "price": 2140,
       "change_pct": 0.94,
-      "source": "yahoo_finance_tw",
+      "source": "twse_mis",
       "stale": false
     },
     "2379": {
-      "price": 909,
-      "change_pct": 2.13,
+      "price": 912,
+      "change_pct": 2.47,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "2383": {
-      "price": 3430,
-      "change_pct": 7.69,
+      "price": 3445,
+      "change_pct": 8.16,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -46,20 +46,20 @@
       "stale": false
     },
     "2464": {
-      "price": 201.5,
-      "change_pct": 4.4,
+      "price": 202,
+      "change_pct": 4.66,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "2891": {
-      "price": 57.3,
-      "change_pct": 2.87,
-      "source": "twse_mis",
+      "price": 57.1,
+      "change_pct": 2.51,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "3017": {
-      "price": 2525,
-      "change_pct": 3.7,
+      "price": 2520,
+      "change_pct": 3.49,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -82,8 +82,8 @@
       "stale": false
     },
     "3661": {
-      "price": 3840,
-      "change_pct": 0.79,
+      "price": 3855,
+      "change_pct": 1.18,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -94,8 +94,8 @@
       "stale": false
     },
     "0050": {
-      "price": 90.6,
-      "change_pct": 1.97,
+      "price": 90.55,
+      "change_pct": 1.91,
       "source": "yahoo_finance_tw",
       "stale": false
     }
