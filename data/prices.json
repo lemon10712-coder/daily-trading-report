@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/30 下午1:04:50",
-  "updated_at_iso": "2026-12-30T05:04:50.343Z",
+  "updated_at": "2026/12/30 下午1:06:06",
+  "updated_at_iso": "2026-12-30T05:06:06.353Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -10,20 +10,20 @@
   },
   "prices": {
     "1303": {
-      "price": 190.5,
-      "change_pct": 0.26,
+      "price": 190,
+      "change_pct": 0,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "1519": {
-      "price": 655,
-      "change_pct": -2.38,
-      "source": "twse_mis",
+      "price": 651,
+      "change_pct": -2.98,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "2308": {
-      "price": 1090,
-      "change_pct": -0.91,
+      "price": 1085,
+      "change_pct": -1.36,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -40,14 +40,14 @@
       "stale": false
     },
     "2379": {
-      "price": 908,
-      "change_pct": -0.22,
+      "price": 909,
+      "change_pct": -0.11,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "2383": {
-      "price": 3335,
-      "change_pct": -3.75,
+      "price": 3330,
+      "change_pct": -3.9,
       "source": "yahoo_finance_tw",
       "stale": false
     },
@@ -58,26 +58,26 @@
       "stale": false
     },
     "2454": {
-      "price": 3695,
-      "change_pct": 0.54,
+      "price": 3690,
+      "change_pct": 0.41,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "2464": {
-      "price": 202,
-      "change_pct": 0.5,
+      "price": 200.5,
+      "change_pct": -0.25,
       "source": "yahoo_finance_tw",
       "stale": false
     },
     "3037": {
-      "price": 621,
-      "change_pct": 2.14,
-      "source": "twse_mis",
+      "price": 617,
+      "change_pct": 1.48,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "3189": {
-      "price": 386,
-      "change_pct": -1.4,
+      "price": 385.5,
+      "change_pct": -1.53,
       "source": "yahoo_finance_tw",
       "stale": false
     },
