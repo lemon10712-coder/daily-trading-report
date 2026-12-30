@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/30 上午9:05:05",
-  "updated_at_iso": "2026-12-30T01:05:05.729Z",
+  "updated_at": "2026/12/30 上午9:13:52",
+  "updated_at_iso": "2026-12-30T01:13:52.038Z",
   "price_type": "intraday",
   "quote_status": {
     "expected": 15,
@@ -10,15 +10,15 @@
   },
   "prices": {
     "1303": {
-      "price": 188.5,
-      "change_pct": -0.79,
+      "price": 187,
+      "change_pct": -1.58,
       "source": "twse_mis",
       "stale": false
     },
     "1519": {
-      "price": 666,
-      "change_pct": -0.75,
-      "source": "twse_mis",
+      "price": 671,
+      "change_pct": 10,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "2308": {
@@ -64,9 +64,9 @@
       "stale": false
     },
     "2464": {
-      "price": 201,
-      "change_pct": 4.15,
-      "source": "yahoo_finance_tw",
+      "price": 196.5,
+      "change_pct": -2.24,
+      "source": "twse_mis",
       "stale": false
     },
     "3037": {
@@ -76,9 +76,9 @@
       "stale": false
     },
     "3189": {
-      "price": 393,
-      "change_pct": 0.38,
-      "source": "twse_mis",
+      "price": 391.5,
+      "change_pct": 9.97,
+      "source": "yahoo_finance_tw",
       "stale": false
     },
     "3443": {
@@ -94,9 +94,9 @@
       "stale": false
     },
     "6213": {
-      "price": 415,
-      "change_pct": -2.35,
-      "source": "twse_mis",
+      "price": 425,
+      "change_pct": 3.66,
+      "source": "yahoo_finance_tw",
       "stale": false
     }
   }
