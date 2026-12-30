@@ -3237,31 +3237,58 @@
           "affected_symbols": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "recorded_at": "2026-12-30T06:20:46.195Z",
+      "reviewed_symbols": 15,
+      "average_score": 52.7,
+      "verdict": "整體需要改善",
+      "direction_correct": 9,
+      "direction_wrong": 5,
+      "main_pick_count": 6,
+      "main_pick_triggered": 3,
+      "main_pick_wins": 0,
+      "main_pick_losses": 3,
+      "lessons": [
+        {
+          "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
+          "affected_symbols": 15
+        },
+        {
+          "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
+          "affected_symbols": 8
+        },
+        {
+          "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
+          "affected_symbols": 5
+        }
+      ]
     }
   ],
   "recurring_lessons": [
     {
       "rule": "調整進場、停損或第一停利，使計畫風報比至少 2",
-      "occurrence_days": 97,
-      "affected_symbols_total": 1406,
+      "occurrence_days": 98,
+      "affected_symbols_total": 1421,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "status": "eligible_for_review"
     },
     {
       "rule": "降低前一日大漲後的延續假設；開盤跌破 VWAP／首 15 分鐘低點時取消做多",
-      "occurrence_days": 96,
-      "affected_symbols_total": 710,
+      "occurrence_days": 97,
+      "affected_symbols_total": 715,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "status": "eligible_for_review"
     },
     {
       "rule": "進場需增加 VWAP、首 15 分鐘結構與量能確認，避免只因價格碰區間就進場",
-      "occurrence_days": 93,
-      "affected_symbols_total": 510,
+      "occurrence_days": 94,
+      "affected_symbols_total": 518,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "status": "eligible_for_review"
     },
     {
@@ -3298,15 +3325,15 @@
     }
   ],
   "summary": {
-    "trading_days": 103,
-    "average_strategy_score": 44.3,
-    "total_reviewed_symbols": 1428,
-    "main_pick_count": 251,
-    "main_pick_triggered": 138,
+    "trading_days": 104,
+    "average_strategy_score": 44.4,
+    "total_reviewed_symbols": 1443,
+    "main_pick_count": 257,
+    "main_pick_triggered": 141,
     "main_pick_wins": 54,
-    "main_pick_losses": 84,
-    "direction_correct": 563,
-    "direction_wrong": 710
+    "main_pick_losses": 87,
+    "direction_correct": 572,
+    "direction_wrong": 715
   },
-  "updated_at": "2026-12-29T06:20:43.087Z"
+  "updated_at": "2026-12-30T06:20:46.196Z"
 }
